@@ -1,7 +1,9 @@
 Welcome to the PCB-Prototyping-Catalogue wiki!
 
-- [PCB components i use on my PCB designs](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/PCB-components-i-use-on-my-PCB-designs)
+- PCB Components
+  - [List of components i use on my PCB designs](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/PCB-components-i-use-on-my-PCB-designs)
 
 <br>
 
-- [DIY versus PRO PCB versions](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/DIY-versus-PRO-smart-PCB-versions)
+- DIY and PRO PCBs
+  - [differences between the DIY and the PRO PCB versions](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/DIY-versus-PRO-smart-PCB-versions)
