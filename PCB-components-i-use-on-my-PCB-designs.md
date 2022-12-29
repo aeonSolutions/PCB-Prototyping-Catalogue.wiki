@@ -20,7 +20,7 @@
 - b06zk 8918b
 
 *Authentication & Security*
-- SOIC-8 ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique experimental data exchange
+- SOIC-8 ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique data exchange
 
 *Storage* (Smart Edge Storage)
 - eMMC
