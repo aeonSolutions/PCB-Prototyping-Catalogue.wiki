@@ -19,6 +19,10 @@
 - Goodix
   - [GR551x](https://datasheet.lcsc.com/lcsc/2101051104_Goodix-Technology-GR5515IGND_C2680494.pdf)
 
+- Zhuhai Jieli Technology
+  - [ac6963a](https://www.lenzetech.com/public/store/pdf/jsggs/AC6963A%C2%A0Datasheet%C2%A0V1.0.pdf)
+
+ 
 
 *UWB Modules*
   - HS6621 
