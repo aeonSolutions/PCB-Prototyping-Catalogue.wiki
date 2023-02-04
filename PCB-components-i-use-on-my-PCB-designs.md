@@ -22,7 +22,10 @@
 - Zhuhai Jieli Technology
   - [ac6963a](https://www.lenzetech.com/public/store/pdf/jsggs/AC6963A%C2%A0Datasheet%C2%A0V1.0.pdf)
 
+- realtek
+  - [RTL8762D](https://www.realmcu.com/en/Home/Product/52feef61-22d0-483e-926f-06eb10e804ca)
  
+
 
 *UWB Modules*
   - HS6621 
