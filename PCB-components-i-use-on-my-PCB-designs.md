@@ -2,6 +2,8 @@
 *CPUs*
 - Media Tek
   - [MT7688](https://cdn.hackaday.io/files/279051193887520/MT7688_Datasheet_v1_4.pdf)
+
+<br>
  
 *MCUs*
 - Tensilica LX6 Dual core 240 Mhz
@@ -28,11 +30,12 @@
 - Renesas
   - [DA14683](https://www.renesas.com/us/en/document/dst/da14683-datasheet)
 
+<br>
+
 *UWB Modules*
   - HS6621 
 
-*upcoming*
-- b06zk 8918b
+
 
 *Authentication & Security*
 - SOIC-8 ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique data exchange
