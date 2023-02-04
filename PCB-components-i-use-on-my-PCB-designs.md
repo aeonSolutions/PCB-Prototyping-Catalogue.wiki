@@ -35,11 +35,13 @@
 *UWB Modules*
   - HS6621 
 
-
-
+<br>
+ 
 *Authentication & Security*
 - SOIC-8 ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique data exchange
 
+<br>
+ 
 *Storage* (Smart Edge Storage)
 - eMMC
 - Flash SPI
@@ -48,27 +50,37 @@
   - [K9F4G08UOD](https://s.click.aliexpress.com/e/_DB2PLgn)
   - SDCard
 
+<br>
+ 
 *Memory*
 - PSRAM
   - [LY68L6400S](https://s.click.aliexpress.com/e/_DeuatJ9)
 - DDRx RAM
 
+<br>
+ 
 *Wired Connectivity*
 - CANBUS ([MCP2515](https://s.click.aliexpress.com/e/_DncRgN5), [TJA1050](https://s.click.aliexpress.com/e/_DF0Cqyb))
 - [Ethernet 10/100 Mbit](https://s.click.aliexpress.com/e/_DlZVeoT)
 - USB (M-USB, USB-C)
 
+<br>
+ 
 *Sensors & Sensing*
 - Health and Wellbeing
   - [AD8232](https://www.aliexpress.com/item/33017023916.html?gatewayAdapt=4itemAdapt) for Measuremrnts of Bio compatible Electromagentic fields (Heart rate, ECG, wireless attack detection for Home security)
   - Heart rate sensor HRS3300 [datasheet](http://www.tianyihexin.com/pic/file/20170627/20170627154877337733.pdf)
   
+<br>
+ 
 - Temperature and Humidity
   - [SHT3x](https://s.click.aliexpress.com/e/_DkC7RQL)
   - [MAX6675](https://s.click.aliexpress.com/e/_Dkq3tpv)
   - [DS1820](https://s.click.aliexpress.com/e/_DFNPD27)
   - [AHT20](https://s.click.aliexpress.com/e/_Dm1hGyb)
 
+<br>
+ 
 - Laser T.O.F.
   - [VL6180X](https://s.click.aliexpress.com/e/_DmCp9R5)
 - Hall effect current detection
@@ -84,11 +96,15 @@
   - ADS1263
   - ADS1262
 
+<br>
+ 
 *Robotics* 
 - Bidirectional Motor Driver
   - [MX08E](https://s.click.aliexpress.com/e/_DFN2CG7)
   - [LB1930MC](https://s.click.aliexpress.com/e/_DmuwGhd)
 
+<br>
+ 
 *Displays*
 - [HMI](https://www.aliexpress.com/item/1005003950708884.html?spm=a2g0o.cart.0.0.47ef38danrkSQs&mp=1)
   - [ILI9486 FT6236 3.5" 320x480 w/ Touch](https://www.aliexpress.com/item/1005003950708884.html?spm=a2g0o.cart.0.0.47ef38danrkSQs&mp=1)
@@ -101,9 +117,13 @@
   - [2.13" 212x104 Tri color](https://s.click.aliexpress.com/e/_DCYDTGB)
   - [2.9" 296x128 Tri color](https://www.aliexpress.com/item/1005004084856855.html?spm=a2g0o.order_list.0.0.6cc41802UEa7q0)
 
+<br>
+ 
 *Authentication*
 - RFID [NFC](https://s.click.aliexpress.com/e/_DEkHPRl), RFID UHF
 
+<br>
+ 
 *Connectivity*
 - GSM LTE 4G ([SIM7000E](https://s.click.aliexpress.com/e/_DB7kwwR))
 - WIFI 2.4Ghz , 5.0Ghz
@@ -113,6 +133,8 @@
   - [Nordic NRF2901](https://s.click.aliexpress.com/e/_DCSsPLN)
   - SI24R1
 
+<br>
+ 
 *Power Management*
 - Linear regulators
   - [AMS1117](https://s.click.aliexpress.com/e/_DeDp6cP)
@@ -125,16 +147,24 @@
     - AMS1117-ADJ
   - [ZLDO1117G50TA](https://www.aliexpress.com/item/32680980271.html?spm=a2g0o.order_list.0.0.31f31802DgakWj)
   
+<br>
+ 
 - Charge Pumps
   - [HX4002B](https://s.click.aliexpress.com/e/_DehuJvZ)
 
+<br>
+ 
 - Boost Converters
   - [Step up 24V 2A MT3608](https://s.click.aliexpress.com/e/_Dmlecr1)
 
+<br>
+ 
 - High Frequency Buck Converter (DC/DC)
   - [5V 1A 2.5A step down AUR9718 AUR9719](https://www.aliexpress.com/item/32905713669.html?spm=a2g0o.order_list.0.0.31f31802DgakWj)
   - [5V step down ST1S09](https://s.click.aliexpress.com/e/_DeT7V51)
   
+<br>
+ 
 - AC DC converters
   - [8W 18W 25W 36W 50W Transformer](https://s.click.aliexpress.com/e/_DC0rbdt)
   - [HLK PMxx](https://s.click.aliexpress.com/e/_Dk7IX43)
@@ -152,6 +182,8 @@
     - HLK-5M012(12V 5W)
     - HLK-5M24(24V 5W)
   
+<br>
+ 
 - Battery Management Systems (BMS)
   - [TP4056](https://www.aliexpress.com/item/1005003116984249.html?spm=a2g0o.order_list.0.0.31f31802DgakWj)
   - [CN3065](https://s.click.aliexpress.com/e/_DEQw3j9)
