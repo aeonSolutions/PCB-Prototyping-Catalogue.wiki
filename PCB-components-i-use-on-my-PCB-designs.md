@@ -1,5 +1,8 @@
 ### In here one will find the following kind of components
-
+*CCUs*
+-  Media Tek
+  - [MT7688](https://cdn.hackaday.io/files/279051193887520/MT7688_Datasheet_v1_4.pdf)
+ 
 *MCUs*
 - Tensilica LX6 Dual core 240 Mhz
   - [ESP32 S2](https://s.click.aliexpress.com/e/_DmJXVSR)
