@@ -19,13 +19,14 @@
   - AT5 SAM D21
 
 - Goodix
-  - [GR551x](https://datasheet.lcsc.com/lcsc/2101051104_Goodix-Technology-GR5515IGND_C2680494.pdf)
+  - [GR551x](https://datasheet.lcsc.com/lcsc/2101051104_Goodix-Technology-GR5515IGND_C2680494.pdf). ARM® Cortex®-M4F 32-bit micro-processor with floating point support up to 64 MHz.
 
 - Zhuhai Jieli Technology
-  - [ac6963a](https://www.lenzetech.com/public/store/pdf/jsggs/AC6963A%C2%A0Datasheet%C2%A0V1.0.pdf)
+  - [ac6963a](https://www.lenzetech.com/public/store/pdf/jsggs/AC6963A%C2%A0Datasheet%C2%A0V1.0.pdf) 32-bit DSP supports hardware Float Point
+Unit (FPU) up to 160MHz
 
 - Realtek
-  - [RTL8762D](https://www.realmcu.com/en/Home/Product/52feef61-22d0-483e-926f-06eb10e804ca)
+  - [RTL8762D](https://www.realmcu.com/en/Home/Product/52feef61-22d0-483e-926f-06eb10e804ca) ARM Cortex-M4 max frequency 90MHz. 
  
 - Renesas
   - [DA14683](https://www.renesas.com/us/en/document/dst/da14683-datasheet) ARM® Cortex®-M0 CPU delivering up to 86 DMIPS (at maximum 96 MHz system speed). Application cryptographic engine with ECC, AES256, SHA-1, SHA-256, SHA-512 and True Random Number Generator
