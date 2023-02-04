@@ -28,7 +28,7 @@
   - [RTL8762D](https://www.realmcu.com/en/Home/Product/52feef61-22d0-483e-926f-06eb10e804ca)
  
 - Renesas
-  - [DA14683](https://www.renesas.com/us/en/document/dst/da14683-datasheet) ARM® Cortex®-M0 CPU delivering up to 86 DMIPS (at maximum 96 MHz system speed)
+  - [DA14683](https://www.renesas.com/us/en/document/dst/da14683-datasheet) ARM® Cortex®-M0 CPU delivering up to 86 DMIPS (at maximum 96 MHz system speed). Application cryptographic engine with ECC, AES256, SHA-1, SHA-256, SHA-512 and True Random Number Generator
 
 <br>
 
