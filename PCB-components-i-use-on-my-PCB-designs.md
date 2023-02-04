@@ -16,6 +16,10 @@
 - Atmel 
   - AT5 SAM D21
 
+- Goodix
+  - [GR551x](https://datasheet.lcsc.com/lcsc/2101051104_Goodix-Technology-GR5515IGND_C2680494.pdf)
+
+
 *UWB Modules*
   - HS6621 
 
