@@ -1,6 +1,6 @@
 ### In here one will find the following kind of components
-*CCUs*
--  Media Tek
+*CPUs*
+- Media Tek
   - [MT7688](https://cdn.hackaday.io/files/279051193887520/MT7688_Datasheet_v1_4.pdf)
  
 *MCUs*
