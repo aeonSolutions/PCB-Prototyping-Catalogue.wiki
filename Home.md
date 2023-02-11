@@ -1,12 +1,12 @@
 Welcome to the PCB-Prototyping-Catalogue wiki!
 
 - Fully tested & ready to use PCB designs
-  - [See list here]()
+  - [See the list here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Fully-tested-&-ready-to-use-PCB-designs)
 
 <br>
 
 - PCB Components
-  - [List of components i use on my PCB designs](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/PCB-components-i-use-on-my-PCB-designs)
+  - [List of components I use on my PCB designs](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/PCB-components-i-use-on-my-PCB-designs)
 
 <br>
 
