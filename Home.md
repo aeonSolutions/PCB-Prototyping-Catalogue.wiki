@@ -2,7 +2,7 @@ Welcome to the PCB-Prototyping-Catalogue wiki!
 
 <br>
 
-- Fully tested & ready to use PCB designs
+- Fully tested & ready to order PCB fabrication
   - [See the list here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Fully-tested-&-ready-to-use-PCB-designs)
 
 <br>
