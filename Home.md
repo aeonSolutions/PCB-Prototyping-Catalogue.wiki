@@ -14,3 +14,5 @@ Welcome to the PCB-Prototyping-Catalogue wiki!
 
 - DIY and PRO PCBs
   - [differences between the DIY and the PRO PCB versions](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/DIY-versus-PRO-smart-PCB-versions)
+
+<br>
