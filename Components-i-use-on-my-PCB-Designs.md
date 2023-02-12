@@ -5,6 +5,9 @@
 - Buffalo Lab
   - [BL808 x64](https://files.pine64.org/doc/datasheet/ox64/BL808_DS_en_1.1(open).pdf)
 
+*EDGE AI-enabled CPUs*
+- [Kendryte K210](https://www.canaan.io/developer)
+
 <br>
  
 *MCUs*
