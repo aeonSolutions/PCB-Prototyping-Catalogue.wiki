@@ -2,6 +2,8 @@
 *CPUs*
 - Media Tek
   - [MT7688](https://cdn.hackaday.io/files/279051193887520/MT7688_Datasheet_v1_4.pdf)
+- Buffalo Lab
+  - [BL808 x64](https://files.pine64.org/doc/datasheet/ox64/BL808_DS_en_1.1(open).pdf)
 
 <br>
  
