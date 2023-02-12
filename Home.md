@@ -8,7 +8,7 @@ Welcome to the PCB-Prototyping-Catalogue wiki!
 <br>
 
 - PCB Components
-  - [List of components I use on my PCB designs](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/PCB-components-i-use-on-my-PCB-designs)
+  - [List of components I use on my PCB designs](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Components-i-use-on-my-PCB-Designs)
 
 <br>
 
