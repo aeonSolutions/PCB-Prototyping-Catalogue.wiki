@@ -32,14 +32,14 @@ Unit (FPU) up to 160MHz
 
 - Realtek
   - [RTL8762D](https://www.realmcu.com/en/Home/Product/52feef61-22d0-483e-926f-06eb10e804ca) ARM Cortex-M4 max frequency 90MHz. 
-  - RTL8762DGF     90MHz  BT5.1  512KB   18   QFN32 5x5
-  - RTL8762DGF-VS  90MHz  BT5.1  1024KB  18   QFN32 5x5
-  - RTL8762DKF     90MHz  BT5.1  512KB   34   QFN48 6x6
-  - RTL8762DKF-VS  90MHz  BT5.1  1024KB  34   QFN48 6x6
-  - RTL8762DWF     90MHz  BT5.1  1024KB  40   QFN56 7x7
-  - RTL8762DDF     60MHz  BT5.1  512KB   26   QFN40 5x5
-  - RTL8762DK      90MHz  BT5.1   --     32   QFN48 6x6
-  - RTL8762DT      90MHz  BT5.1   --     38  QFN56 7x7
+  - RTL8762DGF ░ ░ ░ ░90MHz ░ BT5.1 ░ 512KB ░░ 18 ░ QFN32 5x5
+  - RTL8762DGF-VS ░ ░ 90MHz ░ BT5.1 ░ 1024KB ░ 18 ░ QFN32 5x5
+  - RTL8762DKF ░ ░ ░░ 90MHz ░ BT5.1 ░ 512KB  ░ 34 ░ QFN48 6x6
+  - RTL8762DKF-VS ░ ░ 90MHz ░ BT5.1 ░ 1024KB ░ 34 ░ QFN48 6x6
+  - RTL8762DWF ░ ░ ░░ 90MHz ░ BT5.1 ░ 1024KB ░ 40 ░ QFN56 7x7
+  - RTL8762DDF ░ ░ ░░ 60MHz ░ BT5.1 ░ 512KB  ░ 26 ░ QFN40 5x5
+  - RTL8762DK ░ ░ ░ ░ 90MHz ░ BT5.1 ░░ -- ░ ░ ░32 ░ QFN48 6x6
+  - RTL8762DT ░ ░ ░ ░ 90MHz ░ BT5.1 ░░ -- ░ ░ ░38 ░ QFN56 7x7
   - RTL8762DW
 
 <!--EndFragment-->
