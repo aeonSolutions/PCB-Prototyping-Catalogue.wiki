@@ -50,4 +50,10 @@ These Smart DAQ devices are of type "Internet of Everything" (IoE) Smart Devices
 </p>
 
 <br>
+- [InnoTech Intelligent Weight Scale](https://github.com/aeonSolutions/AeonLabs-InnoTech-Intelligent-Weight-Scale)
 
+This smart PCB is a direct replacement of the one that is installed on all InnoTech Weight Scales. Features a color LCD and you can connect to your home automation without the need for third-party cloud storage. This way your health data never leaves your home.
+<p align="center">
+<img src="https://github.com/aeonSolutions/AeonLabs-InnoTech-Intelligent-Weight-Scale/raw/main/innotechWieghtScaleAd.jpg" height="150">
+  <img src="https://github.com/aeonSolutions/AeonLabs-InnoTech-Intelligent-Weight-Scale/raw/main/designs/pcb_with_lcd.jfif" height="150">
+</p>
