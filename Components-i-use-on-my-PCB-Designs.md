@@ -41,10 +41,6 @@ Unit (FPU) up to 160MHz
   - RTL8762DK ░ ░ ░ ░ 90MHz ░ BT5.1 ░░ -- ░ ░ ░32 IO ░ QFN48 6x6
   - RTL8762DT ░ ░ ░ ░ 90MHz ░ BT5.1 ░░ -- ░ ░ ░38 IO ░ QFN56 7x7
   - RTL8762DW
-
-<!--EndFragment-->
-</body>
-</html>
  
 - Renesas
   - [DA14683](https://www.renesas.com/us/en/document/dst/da14683-datasheet) ARM® Cortex®-M0 CPU delivering up to 86 DMIPS (at maximum 96 MHz system speed). Application cryptographic engine with ECC, AES256, SHA-1, SHA-256, SHA-512 and True Random Number Generator
