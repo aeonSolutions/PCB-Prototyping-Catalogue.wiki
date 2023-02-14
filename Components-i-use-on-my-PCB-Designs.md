@@ -178,10 +178,15 @@ Unit (FPU) up to 160MHz
 
 <br>
  
-- High Frequency Buck Converter (DC/DC)
+- High-Frequency Buck Converter (DC/DC)
   - [5V 1A 2.5A step down AUR9718 AUR9719](https://www.aliexpress.com/item/32905713669.html?spm=a2g0o.order_list.0.0.31f31802DgakWj)
   - [5V step down ST1S09](https://s.click.aliexpress.com/e/_DeT7V51)
   
+<br>
+
+- ESD protection
+  - [SP0503BAHTG](https://s.click.aliexpress.com/e/_DlTqzXT) [[datasheet](https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sp05_datasheet.pdf.pdf)]
+
 <br>
  
 - AC DC converters
@@ -207,5 +212,7 @@ Unit (FPU) up to 160MHz
   - [TP4056](https://www.aliexpress.com/item/1005003116984249.html?spm=a2g0o.order_list.0.0.31f31802DgakWj)
   - [CN3065](https://s.click.aliexpress.com/e/_DEQw3j9)
   - [SY6982EQDC](https://s.click.aliexpress.com/e/_DD3JH8f)
+  - [MCP73123]() [[datasheet](https://ww1.microchip.com/downloads/en/DeviceDoc/22191E.pdf)]
+
  
  <br>
