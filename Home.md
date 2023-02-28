@@ -23,4 +23,4 @@ Welcome to the PCB-Prototyping-Catalogue wiki!
 <br>
 
 - Contributing
- - [Your Contributions Matter](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Your-Contributions-Matter)
+  - [Your Contributions Matter](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Your-Contributions-Matter)
