@@ -18,7 +18,7 @@ Welcome to the PCB-Prototyping-Catalogue wiki!
 <br>
 
 - Licensing 
-  - [AeonLabs Solutions for Open Hardware & Source Development]()
+  - [AeonLabs Solutions for Open Hardware & Source Development](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/AeonLabs-Solutions-for-Open-Hardware-&-Source-Development)
 
 <br>
 
