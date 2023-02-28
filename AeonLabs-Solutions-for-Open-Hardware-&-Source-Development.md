@@ -33,3 +33,6 @@ The majority of AeonLabs software applications and hardware electronics are avai
 - Make “open” consumer devices
 - Accept Digital Rights Management terms, please see the [GPL FAQ](http://www.gnu.org/licenses/gpl-faq.html#DRMProhibited)
 - Take special consideration when attempting to enforce software patents [FAQ](https://www.gnu.org/licenses/gpl-faq.html#v3PatentRetaliation)
+
+
+If the open source license model [isn't the right fit](https://www.gnu.org/licenses/why-not-lgpl.html) for your project or you have concerns about being able to comply with the license terms, [contact AeonLabs. ](mailto:mtpsilva@gmail.com). I can help you secure rights to develop, use and distribute your application or hardware under a choice of [commercial license packages].
