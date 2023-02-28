@@ -16,3 +16,7 @@ Welcome to the PCB-Prototyping-Catalogue wiki!
   - [differences between the DIY and the PRO PCB versions](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/DIY-versus-PRO-smart-PCB-versions)
 
 <br>
+
+- Licensing 
+  - [AeonLabs Solutions for Open Hardware & Source Development]()
+
