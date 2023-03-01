@@ -1,10 +1,12 @@
-## Our Pledge
+# Contributor Code of Conduct
 
-We as members, contributors, and leaders pledge to make participation in our community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
+## AeonLab's way of work
 
-We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
+All, members and contributors, agree to make participation in this project's community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
 
-## Our Standards
+All, members and contributors, agree to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
+
+## AeonLabs Standards
 
 Examples of behavior that contributes to a positive environment for our community include:
 
@@ -80,3 +82,6 @@ Community Impact Guidelines were inspired by [Mozilla's code of conduct enforcem
 
 For answers to common questions about this code of conduct, see the FAQ at
 https://www.contributor-covenant.org/faq. Translations are available at https://www.contributor-covenant.org/translations.
+
+<br>
+<br>
