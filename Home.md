@@ -1,6 +1,6 @@
 Welcome to the PCB-Prototyping-Catalogue wiki.
 
-<br>
+░ ░AeonLabs, a personal brand of Miguel T., is about the conceptualization, design, and prototyping of technology solutions for Enterprise businesses and Institutions. To know more about the author visit his [LinkedIn profile](https://www.linkedin.com/in/migueltomas/). <br> 
 
 ## AeonLabs Open Hardware PCB Electronics
   - DIY versus PRO PCBs
