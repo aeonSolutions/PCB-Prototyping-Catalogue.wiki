@@ -1,19 +1,19 @@
 Welcome to the PCB-Prototyping-Catalogue wiki!
 
 <br>
+- AeonLabs Open Hardware PCB electronics
+  - DIY versus PRO PCBs
+    - [differences between the DIY and the PRO PCB versions](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/DIY-versus-PRO-smart-PCB-versions)
 
-- Fully tested & ready to order PCB fabrication
-  - [See the list here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Fully-tested-&-ready-to-use-PCB-designs)
+  - Fully tested & ready to buy online or order fabrication
+    - [See the list here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Fully-tested-&-ready-to-use-PCB-designs)
+
+  - PCB Components used
+    - [List of components I use on my PCB designs](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Components-i-use-on-my-PCB-Designs)
 
 <br>
 
-- PCB Components
-  - [List of components I use on my PCB designs](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Components-i-use-on-my-PCB-Designs)
 
-<br>
-
-- DIY and PRO PCBs
-  - [differences between the DIY and the PRO PCB versions](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/DIY-versus-PRO-smart-PCB-versions)
 
 <br>
 
