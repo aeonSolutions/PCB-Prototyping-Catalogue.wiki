@@ -1,4 +1,4 @@
-Welcome to AeonLabs's Conceptualization, Design & Prototyping-Catalogue.
+Welcome to AeonLabs's Conceptualization, Design & Prototyping Catalogue.
 
 ░ ░AeonLabs, a personal brand of Miguel T., is about the conceptualization, design, and prototyping of open technology solutions for Enterprise businesses and Institutions. To know more about the author visit his [LinkedIn profile](https://www.linkedin.com/in/migueltomas/). 
 
