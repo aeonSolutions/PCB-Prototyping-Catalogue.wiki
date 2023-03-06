@@ -18,6 +18,7 @@ GBRL command: $BLE
 
 GBRL command: $BLE
 
+__________________________________________________________
 <br>
 <br>
 
@@ -65,6 +66,9 @@ GBRL command:
 
 GBRL command:
 
+__________________________________________________________
+
+<br>
 <br>
 
 ### Concrete Specifications Configuration
@@ -77,6 +81,9 @@ GBRL command:
 
 GBRL command:
 
+__________________________________________________________
+
+<br>
 <br>
 
 ### Onboard Sensors
