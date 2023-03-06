@@ -10,3 +10,6 @@ This Device's connectivity and plugs include the following:
 <p align="center">
 <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/Designs/concrete_maturity_connectivity_plugs.png" height="450">
 </p>
+
+<br>
+<br>
