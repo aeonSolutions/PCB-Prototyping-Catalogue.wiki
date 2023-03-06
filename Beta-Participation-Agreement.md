@@ -89,11 +89,14 @@ both parties.
 - If Participant is a company or other entity, Participant shall disclose Confidential Information only to those of its employees who need to know such information for the purpose of testing AeonLabs’s products and services, and who are subject to written obligations of confidentiality.
 
 - Participant acknowledges that the Beta Test Material contains Confidential Information developed or acquired by AeonLabs and that all right, title, and interest therein and in other AeonLabs Confidential Information remain vested in AeonLabs. Participant shall not, and shall ensure that all Recipients do
-not, disclose that it is evaluating or testing or has evaluated or tested the Beta Test Material (or the results of such testing) to any third party without AeonLabs’s prior written consent, including but not limited to disclosure over social media. In addition, Participant agrees to treat any
-communications and reports prepared under this Agreement as Confidential Information and will not divulge the existence or content of such communications or reports to any third party without AeonLabs’s prior written consent.
+not, disclose that it is evaluating or testing or has evaluated or tested the Beta Test Material (or the results of such testing) to any third party without AeonLabs’s prior written consent. In addition, Participant agrees to treat any
+communications and reports prepared under this Agreement as public Information and is authorized to divulge and promote on personal blogs and social media the existence or content of such communications or reports as long as are referenced to AeonLabs’s using hashtags or linked web addresses.
 
-- This Agreement shall impose no obligation of confidentiality upon Participant with respect to any portion of the Confidential Information which: (i) now or hereafter, through no act or failure to act on Participant’s part, becomes generally known or available; (ii) is known to Participant at the
-time Participant receives same from AeonLabs as evidenced by written records; (iii) is hereafter furnished to Participant by a third party as a matter of right and without restriction on disclosure.
+- This Agreement shall impose no obligation of confidentiality upon Participant with respect to any portion of the Confidential Information which: 
+
+(i) now or hereafter, through no act or failure to act on Participant’s part, becomes generally known or available; 
+(ii) is known to Participant at the time Participant receives same from AeonLabs as evidenced by written records; 
+(iii) is hereafter furnished to Participant by a third party as a matter of right and without restriction on disclosure.
 
 <br>
 
@@ -102,12 +105,9 @@ time Participant receives same from AeonLabs as evidenced by written records; (i
 - The Beta Test Material provided by AeonLabs and all copies thereof, are proprietary to and the property of AeonLabs. All applicable rights in all copyrights, trademarks, trade secrets, trade names, patents, and other intellectual property rights in or associated with the Beta Test Material are and
 will remain vested in AeonLabs and Participant shall have no such intellectual property rights in the Beta Test Material.
 
-- Participant may not, and shall prevent all Recipients from attempting to, copy or reproduce the Beta Test Material without AeonLabs’s prior written consent, except as reasonably needed to perform its obligations hereunder. Participant may not, and shall prevent all Recipients from attempting to, copy or reproduce any software or documentation provided by AeonLabs, without AeonLabs’s prior written consent, except as is reasonably needed to perform Participant’s conditions under this Agreement. Each permitted copy of software or documentation must contain AeonLabs’s proprietary and copyright notices in the same form as on the original. Participant shall not remove or deface any portion of any legend provided on any part of the Beta Test
-Material.
-
 - Participant agrees to secure and protect the Beta Test Material in a manner consistent with the maintenance of AeonLabs’s rights therein and to take appropriate actions by instruction or agreement with any of its employees or agents.
 
-- Participant shall not, and shall prevent all Recipients from attempting to, reverse engineer, alter, modify, disassemble, or decompile the Beta Test Material, or any part thereof, without AeonLabs’s prior written consent.
+- Participant and all Recipients are allowed to reverse engineer, alter, modify, disassemble, or decompile the Beta Test Material, or any part thereof, with AeonLabs’s written consent for the purpose of publishing on social media, blog articles and alike. 
 
 <br>
 
@@ -123,7 +123,11 @@ Material.
 
 - This Agreement shall terminate upon ten (10) days prior to written notice by either party.
 
-- Upon termination of this Agreement, Participant agrees to (a) return the Beta Test Material and all copies thereof to AeonLabs, if requested by AeonLabs in writing to do so, within seven (7) days after such termination, or (b) if requested by AeonLabs to do so, certify to AeonLabs in writing that the Beta Test Material and all copies thereof have been destroyed, or (c) purchase the Beta Test Material. The provisions of, and the obligations of the parties under, Sections 5, 6, 7, 8, 9, and 10, and any other provisions that would normally survive, shall survive the termination of this Agreement.
+- Upon termination of this Agreement, Participant agrees to:
+
+(a) return the Beta Test Material and all copies thereof to AeonLabs, if requested by AeonLabs in writing to do so, within seven (7) days after such termination, or
+(b) if requested by AeonLabs to do so, certify to AeonLabs in writing that the Beta Test Material and all copies thereof have been destroyed, or
+(c) purchase the Beta Test Material. The provisions of, and the obligations of the parties under, Sections 5, 6, 7, 8, 9, and 10, and any other provisions that would normally survive, shall survive the termination of this Agreement.
 
 <br>
 
@@ -133,12 +137,6 @@ Material.
 SPECIAL, OR PUNITIVE DAMAGES, ARISING OUT OF OR RELATING TO THE BETA TEST MATERIAL OR THE TRANSACTIONS CONTEMPLATED HEREIN, EVEN IF AeonLabs HAS BEEN
 ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. THE PARTIES AGREE THAT THESE LIMITATIONS SHALL APPLY EVEN IF THIS AGREEMENT OR ANY LIMITED REMEDY
 SPECIFIED HEREIN IS FOUND TO HAVE FAILED OF ITS ESSENTIAL PURPOSE.
-
-<br>
-
-**11. Exporting Restrictions**
-
-United States Government Legends. Beta Test Materials, including Software, provided to Participant may be subject to United States Export Restrictions. Participant agrees not to export or re-export any Beta Test Material or accompanying documentation in violation of any applicable laws and regulations of the United States or the country in which Participant obtained them.
 
 <br>
 
@@ -154,17 +152,11 @@ Participant shall not assign any rights or delegate any obligations under this A
 
 <br>
 
-**14. Governing Law**
-
-This Agreement shall be governed by the laws of the State of New York, excluding any such laws that might direct the application of the laws of another jurisdiction. The parties agree that the federal or state courts located in New York, New York shall have exclusive jurisdiction to hear any dispute under this Agreement.
-
-<br>
-
 **15. Entire Agreement**
 
- This Agreement represents the entire agreement between the parties regarding the subject matter hereof and supersede any and all prior agreements between the parties, whether written or oral, regarding the subject matter hereof. This Agreement may not be modified or amended except by the written acceptance of both parties. IN WITNESS WHEREOF, the Participant agrees to the terms of this Agreement effective as of the date of this acceptance.
+ This Agreement represents the entire agreement between the parties regarding the subject matter hereof and supersedes any and all prior agreements between the parties, whether written or oral, regarding the subject matter hereof. This Agreement may not be modified or amended except by the written acceptance of both parties. IN WITNESS WHEREOF, the Participant agrees to the terms of this Agreement effective as of the date of this acceptance.
 
 PARTICIPANT
-Signature
-Participant Name (Print)
-Date
+Signature   ____________________________________________________________________
+Participant Name (Print) _____________________________________________
+Date ___________________
