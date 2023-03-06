@@ -80,7 +80,7 @@ both parties.
 
 - You represent that neither you nor any household member is: a) a member of the press or any public newsgroup, or b) an employee or representative of any competitor of AeonLabs. “Competitor” means any person, firm, corporation, or other entity that provides products or services, or has any significant or material business, in either the home security or smart home industries.
 
-- Participant agrees to be bound by any additional terms and guidelines in AeonLabs’s Website Terms of Service (available at www.AeonLabs.is/legal), including any community guidelines and/or prohibited use, in connection with any user forums available or accessible during the Beta Program.
+- Participant agrees to be bound by any additional terms and guidelines in AeonLabs’s Website Terms of Service (available at https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki), including any community guidelines and/or prohibited use, in connection with any user forums available or accessible during the Beta Program.
 
 <br>
 
