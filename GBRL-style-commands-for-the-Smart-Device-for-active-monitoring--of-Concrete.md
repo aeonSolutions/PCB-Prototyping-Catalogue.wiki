@@ -89,6 +89,7 @@ GBRL command: ` $BLE `
 ### Onboard Sensors
 __________________________________________________________
 
+view list of available sensors
 
 GBRL command: ` $BLE `
 
@@ -96,19 +97,39 @@ GBRL command: ` $BLE `
 
 **Motion Detection**
 
-GBRL command: ` $BLE `
+enable GBRL command: ` $BLE `
+
+disable GBRL command: ` $BLE `
+
+
+view most recent acceleration value (X,Y,Z) GBRL command: ` $BLE `
+
+view most recent Tilt value (X,Y,Z) GBRL command: ` $BLE `
+
+view temperature value GBRL command: ` $BLE `
 
 <br>
 
-**Onboard Temperature**
+**Onboard AHT20/ SHT31 Temperature**
 
-GBRL command: ` $BLE `
+enable GBRL command: ` $BLE `
+
+disable GBRL command: ` $BLE `
+
+
+view current Temperature GBRL command: ` $BLE `
 
 <br>
 
-**Onboard Humidity**
+**Onboard  AHT20/ SHT31  Humidity**
 
-GBRL command: ` $BLE `
+enable GBRL command: ` $BLE `
+
+disable GBRL command: ` $BLE `
+
+
+view current Humidity GBRL command: ` $BLE `
+
 
 <br>
 
