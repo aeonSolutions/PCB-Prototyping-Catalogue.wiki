@@ -49,7 +49,7 @@ The Beta Test Materials may contain or use certain hardware electronics or softw
 
 **4. AeonLabs’s Obligations**
 
-- AeonLabs will deliver the Beta Test Material to Participant at AeonLabs’s expense.
+- AeonLabs will deliver the Beta Test Material to Participant upon mutual agreement of expenses to do so.
 - AeonLabs will provide shipping return services for the Beta Test Material at its own expense.
 - AeonLabs will provide technical support for the Beta Test Material.
 - AeonLabs has no obligation to develop or provide any updates or revisions to the Beta Test Material, and AeonLabs reserves the right to alter or adjust performance specifications for the Beta Test Material as it deems necessary or desirable.
