@@ -1,6 +1,6 @@
 ### About The Beta Participant Agreement
 
-Congratulations on being selected to participate in AeonLabs’s Beta Program! This Beta Participant Agreement is a legal document being executed between you and AeonLabs a personal brand of Miguel T. (“AeonLabs”) that outlines your obligations by participating in the Beta Program. It is important for AeonLabs that you are comfortable with these terms. While it may not be exciting reading, you should read the entire agreement before you sign it. If you do not understand or agree to any part of the agreement, you should not sign this document and instead ask questions before completing it.
+Congratulations on being selected to participate in AeonLabs’s Beta Program! This Beta Participant Agreement is a legal document being executed between you and AeonLabs a personal brand of Miguel T. (“AeonLabs”) that outlines conditions for participating in the Beta Program. It is important for AeonLabs that you are comfortable with these terms. While it may not be exciting reading, you should read the entire agreement before you sign it. If you do not understand or agree to any part of the agreement, you should not sign this document and instead ask questions before completing it.
 
 By signing this document, you are agreeing to all the provisions. Included in these terms is your agreement to:
 - Actively use and evaluate the product or service being tested;
@@ -57,7 +57,7 @@ The Beta Test Materials may contain or use certain software that is owned by thi
 
 <br>
 
-**5. Participant’s Obligations and Representations**
+**5. Participant’s Conditions and Representations**
 
 - Participant agrees to test and evaluate the Beta Test Material as requested and described in any instructions provided by AeonLabs. Participant agrees to familiarize itself with the Beta Test Material information, instructions, and documentation provided by AeonLabs and to only use or test the Beta
 Test Material as directed. Participant will promptly notify AeonLabs of any and all functional flaws, errors, anomalies, and problems directly or indirectly associated with the Beta Test Material known to or discovered by Participant. Participant agrees to provide AeonLabs with such reports via
@@ -104,7 +104,7 @@ time Participant receives same from AeonLabs as evidenced by written records; (i
 - The Beta Test Material provided by AeonLabs and all copies thereof, are proprietary to and the property of AeonLabs. All applicable rights in all copyrights, trademarks, trade secrets, trade names, patents, and other intellectual property rights in or associated with the Beta Test Material are and
 will remain vested in AeonLabs and Participant shall have no such intellectual property rights in the Beta Test Material.
 
-- Participant may not, and shall prevent all Recipients from attempting to, copy or reproduce the Beta Test Material without AeonLabs’s prior written consent, except as reasonably needed to perform its obligations hereunder. Participant may not, and shall prevent all Recipients from attempting to, copy or reproduce any software or documentation provided by AeonLabs, without AeonLabs’s prior written consent, except as is reasonably needed to perform Participant’s obligations under this Agreement. Each permitted copy of software or documentation must contain AeonLabs’s proprietary and copyright notices in the same form as on the original. Participant shall not remove or deface any portion of any legend provided on any part of the Beta Test
+- Participant may not, and shall prevent all Recipients from attempting to, copy or reproduce the Beta Test Material without AeonLabs’s prior written consent, except as reasonably needed to perform its obligations hereunder. Participant may not, and shall prevent all Recipients from attempting to, copy or reproduce any software or documentation provided by AeonLabs, without AeonLabs’s prior written consent, except as is reasonably needed to perform Participant’s conditions under this Agreement. Each permitted copy of software or documentation must contain AeonLabs’s proprietary and copyright notices in the same form as on the original. Participant shall not remove or deface any portion of any legend provided on any part of the Beta Test
 Material.
 
 - Participant agrees to secure and protect the Beta Test Material in a manner consistent with the maintenance of AeonLabs’s rights therein and to take appropriate actions by instruction or agreement with any of its employees or agents.
