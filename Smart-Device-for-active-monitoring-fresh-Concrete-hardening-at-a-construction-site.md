@@ -30,7 +30,7 @@ The proposed assembly solution utilizes a LiPo 2000mAh battery and is able to mo
 
 - [Hardware specifications](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Smart-Device-for-active-monitoring-Concrete---Hardware-specifications)
 - [Device Connectivity and Plugs](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Device-Connectivity-and-Plugs)
-- [Concrete Maturity Models for Streght estimation]()
+- [Concrete Maturity Models for Strength estimation]()
 
 <br>
 
