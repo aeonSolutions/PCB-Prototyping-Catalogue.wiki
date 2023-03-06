@@ -7,8 +7,8 @@ By signing this document, you are agreeing to all the provisions. Included in th
 - Provide the types of feedback requested and respond to questions;
 - Give AeonLabs all rights to use any feedback you submit;
 - You're allowed to disclose that you are participating in the Beta Program;
-- You're allowed to show the prototype (hardware or software) to others while at the same time publishing it on social media;
-- Share  (including social media) copies, pictures, or videos of any materials you receive;
+- You're allowed to show the prototype (hardware or software) to others while at the same time publishing it on social media if includes tagging back to AeonLabs, for instance, a #hashtag;
+- Share (including social media) copies, pictures, or videos of any materials you receive;
 - Return any materials or hardware if requested.
 
 Thank you! We look forward to your participation!
@@ -21,7 +21,7 @@ Version	3 – Last updated March 6, 2023
 
 <br>
 
-This Beta Participant Agreement (“Agreement”) is entered into between ____________________________________________________ (“Participant”) and AeonLabs (“AeonLabs”) and is effective as of the date of signature by the Participant. Participant is an individual that desires to participate in AeonLabs’s Beta Program, which provides access to confidential materials, services, products, and features currently in development by AeonLabs. In exchange, AeonLabs will receive the benefit of Participant’s feedback and reports as a beta tester of AeonLabs’s materials, services, products, and features.
+This Beta Participant Agreement (“Agreement”) is entered into between ____________________________________________________ (“Participant”) and AeonLabs (“AeonLabs”) and is effective as of the date of signature by the Participant. Participant is an individual that desires to participate in AeonLabs’s Beta Program, which provides access to materials, services, products, and features currently in development by AeonLabs. In exchange, AeonLabs will receive the benefit of Participant’s feedback and reports as a beta tester of AeonLabs’s materials, services, products, and features.
 
 <br>
 
@@ -37,13 +37,13 @@ All materials, services, products, and features (including any related component
 
 **2. License**
  
-AeonLabs grants Participant a personal, non-exclusive, non-transferable license to use each Beta Test Material solely for the purpose of Participant’s internal evaluation and testing of the Beta Test Material for AeonLabs. The Beta Test Material may not be disclosed (publicly or privately), sublicensed, sold, assigned, leased, loaned, or otherwise transferred by Participant to any third party, for any reason.
+AeonLabs grants Participant a personal, non-exclusive, non-transferable license to use each Beta Test Material solely for the purpose of Participant’s evaluation and testing of the Beta Test Material for AeonLabs. The Beta Test Material can be disclosed publicly (not privately), sublicensed, sold, assigned, leased, loaned, or otherwise transferred by Participant to any third party, for any reason.
 
 <br>
 
 **3. Third-Party Software**
 
-The Beta Test Materials may contain or use certain software that is owned by third parties ("Third Party Software"). Third-Party Software is subject to terms and conditions other than those in this Agreement. Participant may view the relevant licenses and/or notices for such Third Party Software on their respective websites. A list of third-party software can be provided upon request. As applicable, the terms of Participant’s use of the Third Party Software is subject to and governed by the applicable third party licenses and/or terms of service, except that the Sections “License”, “Disclaimer of Warranty” and “Limitation of Liability” of this Agreement also govern Participant’s use of the Third Party Software. Participant agrees to comply with the terms and conditions of the relevant Third Party Software licenses and/or terms of service.
+The Beta Test Materials may contain or use certain hardware electronics or software that is owned by third parties ("Third Party Software"). Third-Party Software is subject to terms and conditions other than those in this Agreement. Participant may view the relevant licenses and/or notices for such Third Party Software on their respective websites. A list of third-party software can be provided upon request. As applicable, the terms of Participant’s use of the Third Party Software is subject to and governed by the applicable third party licenses and/or terms of service, except that the Sections “License”, “Disclaimer of Warranty” and “Limitation of Liability” of this Agreement also govern Participant’s use of the Third Party Software. Participant agrees to comply with the terms and conditions of the relevant Third Party Software licenses and/or terms of service.
 
 <br>
 
