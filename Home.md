@@ -10,6 +10,11 @@ Welcome to AeonLabs's Conceptualization, Design & Prototyping Catalogue.
 
 - [Smart Device for active monitoring fresh Concrete hardening at a construction site](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Smart-Device-for-active-monitoring-fresh-Concrete-hardening-at-a-construction-site)
 
+<br>
+
+### Data Acquisition & Data Repositories
+
+- [Smart 12-bit DAQ device with unique Data FingerPirnt ID](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)
 
 <br> 
 
