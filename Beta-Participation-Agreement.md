@@ -8,7 +8,7 @@ By signing this document, you are agreeing to all the provisions. Included in th
 - Give AeonLabs all rights to use any feedback you submit;
 - You're allowed to disclose that you are participating in the Beta Program;
 - You're allowed to show the prototype (hardware or software) to others while at the same time publishing it on social media if includes tagging back to AeonLabs, for instance, a #hashtag;
-- Share (including social media) copies, pictures, or videos of any materials you receive;
+- Share (including social media) copies, pictures, or videos of any materials you receive if includes tagging back to AeonLabs, for instance, a #hashtag;
 - Return any materials or hardware if requested.
 
 Thank you! We look forward to your participation!
