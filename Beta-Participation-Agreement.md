@@ -1,14 +1,14 @@
 ### About The Beta Participant Agreement
 
-Congratulations on being selected to participate in AeonLabs’s Beta Program! This Beta Participant Agreement is a legal document being executed between you and AeonLabs a personal brand of Miguel T. (“AeonLabs”) that outlines conditions for participating in the Beta Program. It is important for AeonLabs that you are comfortable with these terms. While it may not be exciting reading, you should read the entire agreement before you sign it. If you do not understand or agree to any part of the agreement, you should not sign this document and instead ask questions before completing it.
+Congratulations on being selected to participate in AeonLabs’s Beta Program! This Beta Participant Agreement is a legal document being executed between you and AeonLabs a personal brand of [Miguel T.](https://www.linkedin.com/in/migueltomas/) (“AeonLabs”) that outlines conditions for participating in the Beta Program. It is important for AeonLabs that you are comfortable with these terms. While it may not be exciting reading, you should read the entire agreement before you sign it. If you do not understand or agree to any part of the agreement, you should not sign this document and instead ask questions before completing it.
 
 By signing this document, you are agreeing to all the provisions. Included in these terms is your agreement to:
 - Actively use and evaluate the product or service being tested;
 - Provide the types of feedback requested and respond to questions;
 - Give AeonLabs all rights to use any feedback you submit;
-- Not disclose that you are participating in the Beta Program;
-- Not show the materials to others;
-- Not share copies, pictures, or videos of any materials you receive in any form (including social media);
+- You're allowed to disclose that you are participating in the Beta Program;
+- You're allowed to show the prototype (hardware or software) to others while at the same time publishing it on social media;
+- Share  (including social media) copies, pictures, or videos of any materials you receive;
 - Return any materials or hardware if requested.
 
 Thank you! We look forward to your participation!
