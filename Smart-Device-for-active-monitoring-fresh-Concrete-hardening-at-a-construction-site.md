@@ -46,6 +46,7 @@ The proposed assembly solution utilizes a LiPo 2000mAh battery and is able to mo
 
 - [Introduction]()
 - [GBRL style commands]()
+- [Upload measured data to a data repository]()
 
 <br>
 
