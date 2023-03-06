@@ -35,10 +35,10 @@ The proposed assembly solution utilizes a LiPo 2000mAh battery and is able to mo
 
 **Smart Device Assembly**
  
-  - [Assembly Instructions](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Assembly-Instructions-of-the-Smart-Device-for-active-monitoring-Concrete) 
   - [Compatible LiPo Bateries](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Compatible-LiPo-Bateries-for-the-Smart-Device-for-active-monitoring-Concrete)
   - [Compatible Temperature Sensors](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Compatible-Temperature-Sensors--for-the-Smart-Device-for-active-monitoring-Concrete)
   - [Waterproof ABS Enclosure](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Waterproof-ABS-Enclosure-for-the-Smart-Device-for-active-monitoring-Concrete)
+  - [Assembly Instructions](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Assembly-Instructions-of-the-Smart-Device-for-active-monitoring-Concrete) 
 
 <br>
 
