@@ -52,8 +52,7 @@ GBRL command: $BLE
 
 <br>
 
-
-** View WIFI Password**
+**View WIFI Password**
 
 GBRL command: $BLE
 
