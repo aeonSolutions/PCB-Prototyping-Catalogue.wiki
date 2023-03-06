@@ -1,3 +1,7 @@
+[Home](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki) >> [Smart Device for active monitoring fresh Concrete hardening at a construction site](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Smart-Device-for-active-monitoring-fresh-Concrete-hardening-at-a-construction-site) >> Hardware Specifications
+
+<br>
+
 ### Smart PCB Hardware Specifications
 The hardware specifications for the 12bit PCB with dimensions of 23.5x43.5mm are the following:
 
