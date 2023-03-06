@@ -21,8 +21,7 @@ Version	3 – Last updated March 6, 2023
 
 <br>
 
-This Beta Participant Agreement (“Agreement”) is entered into between _________________________
-_____________________________________ (“Participant”) and AeonLabs (“AeonLabs”) and is effective as of the date of signature by the Participant. Participant is an individual that desires to participate in AeonLabs’s Beta Program, which provides access to confidential materials, services, products, and features currently in development by AeonLabs. In exchange, AeonLabs will receive the benefit of Participant’s feedback and reports as a beta tester of AeonLabs’s materials, services, products, and features.
+This Beta Participant Agreement (“Agreement”) is entered into between ____________________________________________________ (“Participant”) and AeonLabs (“AeonLabs”) and is effective as of the date of signature by the Participant. Participant is an individual that desires to participate in AeonLabs’s Beta Program, which provides access to confidential materials, services, products, and features currently in development by AeonLabs. In exchange, AeonLabs will receive the benefit of Participant’s feedback and reports as a beta tester of AeonLabs’s materials, services, products, and features.
 
 <br>
 
