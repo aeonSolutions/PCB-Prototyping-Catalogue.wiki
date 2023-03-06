@@ -14,7 +14,8 @@ Welcome to AeonLabs's Conceptualization, Design & Prototyping Catalogue.
   - [Hardware specifications]()
   - [Device Connectivity and Plugs](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Device-Connectivity-and-Plugs)
 
-- [Assembly Instructions]() 
+- Smart Device Assembly 
+  - [Assembly Instructions]() 
   - [Compatible LiPo Bateries]()
   - [Compatible Temperature Sensors]()
   - [Waterproof ABS Enclosure]()
