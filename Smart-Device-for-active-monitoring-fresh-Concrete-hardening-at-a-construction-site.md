@@ -26,3 +26,15 @@ The proposed assembly solution utilizes a LiPo 2000mAh battery and is able to mo
 </p>
 
 <br>
+
+### Index
+
+- Device Specifications
+  - [Hardware specifications]()
+  - [Device Connectivity and Plugs](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Device-Connectivity-and-Plugs)
+
+- Smart Device Assembly 
+  - [Assembly Instructions]() 
+  - [Compatible LiPo Bateries]()
+  - [Compatible Temperature Sensors]()
+  - [Waterproof ABS Enclosure]()
