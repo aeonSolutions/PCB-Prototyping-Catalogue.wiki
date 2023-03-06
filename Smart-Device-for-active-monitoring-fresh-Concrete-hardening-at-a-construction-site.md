@@ -44,9 +44,9 @@ The proposed assembly solution utilizes a LiPo 2000mAh battery and is able to mo
 
 **Communication with the Smart Device**
 
-- [Introduction]()
-- [GBRL style commands]()
-- [Upload measured data to a Data Repository]()
+- [Introduction](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Communication-with-the-Smart-Device--for-active-monitoring-fresh-Concrete)
+- [GBRL style commands](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/GBRL-style-commands-for-the-Smart-Device-for-active-monitoring--of-Concrete)
+- [Upload measured data to a Data Repository](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Upload-measured-data-to-a-Data-Repository-from-the-Smart-Device-for-active-monitoring-of-Concrete)
 
 <br>
 
