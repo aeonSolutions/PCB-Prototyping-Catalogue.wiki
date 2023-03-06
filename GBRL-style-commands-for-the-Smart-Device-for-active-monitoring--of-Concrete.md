@@ -65,7 +65,8 @@ GBRL command: ` $BLE `
 
 <br>
 
-**Upload measurements to a Data Repository**
+### Upload measurements to a Data Repository**
+__________________________________________________________
 
 GBRL command: ` $BLE `
 
