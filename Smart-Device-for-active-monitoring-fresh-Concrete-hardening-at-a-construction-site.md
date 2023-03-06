@@ -21,12 +21,6 @@ The proposed assembly solution utilizes a LiPo 2000mAh battery and is able to mo
 
 <br>
 
-<p align="center">
-<img src="https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/blob/main/designs/smart_fresh_concrete_monitoring_device.jpeg" height="350">
-</p>
-
-<br>
-
 ### Index
 
 - Device Specifications
@@ -38,3 +32,12 @@ The proposed assembly solution utilizes a LiPo 2000mAh battery and is able to mo
   - [Compatible LiPo Bateries]()
   - [Compatible Temperature Sensors]()
   - [Waterproof ABS Enclosure]()
+
+<br>
+
+<p align="center">
+<img src="https://github.com/aeonSolutions/AeonLabs-Monitor-Fresh-Reinforced-concrete-Hardening-Strength-maturity/blob/main/designs/smart_fresh_concrete_monitoring_device.jpeg" height="350">
+</p>
+
+<br>
+<br>
