@@ -1,3 +1,7 @@
+[Home](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki) >> [Smart Device for active monitoring fresh Concrete hardening at a construction site](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Smart-Device-for-active-monitoring-fresh-Concrete-hardening-at-a-construction-site)
+
+<br>
+
 This smart device is able to do active monitoring of fresh concrete at any construction site to determine accurately the concrete strength by the hour. This gives an advantage to a construction site team, as is able to accurately know the exact day the concrete structural element can have formworks removed and this saves time and money. The one available here on GitHub can be customized to function without the need for a cloud server, and instead provide the information on the smart device display only. It can also be configured to do measurements upload to a local server located inside the construction site. 
 
 <br>
