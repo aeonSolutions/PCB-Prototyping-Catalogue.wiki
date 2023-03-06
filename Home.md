@@ -33,6 +33,7 @@ Bug reports and pull requests are welcome on any of AeonLabs repositories. This 
 **[Beta Participation Agreement](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Beta-Participation-Agreement)**
 
 The Beta Participant Agreement is a legal document being executed between you and AeonLabs a personal brand of Miguel T. (“AeonLabs”) that outlines the conditions when participating in the Beta Program.
+
 <br>
 
 ### Coding standards
