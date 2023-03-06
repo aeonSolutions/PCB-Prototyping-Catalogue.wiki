@@ -30,7 +30,7 @@ The proposed assembly solution utilizes a LiPo 2000mAh battery and is able to mo
 
 - [Hardware specifications](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Smart-Device-for-active-monitoring-Concrete---Hardware-specifications)
 - [Device Connectivity and Plugs](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Device-Connectivity-and-Plugs)
-- [Concrete Maturity Models for Strength estimation]()
+- [Concrete Maturity Models for Strength estimation](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Concrete-Maturity-Models-for-Strength-estimation-available-on-the-Smart-Device-for-active-monitoring--Concrete)
 
 <br>
 
@@ -53,8 +53,8 @@ The proposed assembly solution utilizes a LiPo 2000mAh battery and is able to mo
 
 **Setup & Configuration to do Concrete Active Monitoring**
 
-- [Initialization / Reinitialization of the Smart Device]()
-- [Device Configuration and Type of Concrete Measruments]()
+- [Initialization / Reinitialization of the Smart Device](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Initialization---Reinitialization-of-the-Smart-Device-for-active-monitoring-fresh-Concrete-hardening-at-a-construction-site)
+- [Device Configuration and Type of Concrete Measruments](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Device-Configuration-and-Type-of-Concrete-Measurements-for-active-monitoring-fresh-Concrete-hardening)
 
 
 <br>
