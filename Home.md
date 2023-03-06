@@ -4,7 +4,7 @@ Welcome to AeonLabs's Conceptualization, Design & Prototyping Catalogue.
 
 <br>
 
-## Available WIKIs by section
+## Available wiki by section
 
 ### Construction Industry/ Sector
 
