@@ -1,0 +1,1 @@
+Smart Device for active monitoring fresh Concrete hardening at a construction site
