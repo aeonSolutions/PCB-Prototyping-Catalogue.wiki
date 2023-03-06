@@ -42,6 +42,13 @@ The proposed assembly solution utilizes a LiPo 2000mAh battery and is able to mo
 
 <br>
 
+**Communication with the smart device**
+
+- [Introduction]()
+- [GBRL style commands]()
+
+<br>
+
 **Apps Compatible with this smart Device**
 
   - [BLE Terminal Android App](https://play.google.com/store/apps/details?id=com.mightyit.gops.bleterminal&hl=en&gl=US&referrer=utm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_term%3Dble+terminal&pcampaignid=APPU_1_YoUDZLWFO8mG9u8P1YiVyAI)
