@@ -6,19 +6,19 @@
 __________________________________________________________
 
 
-GBRL command: `$BLE`
+GBRL command: ` $BLE `
 
 <br>
 
 **Setup ALWAYS ON**
 
-GBRL command: $BLE
+GBRL command: ` $BLE `
 
 <br>
 
 **Setup BLE Connectivity Interval**
 
-GBRL command: $BLE
+GBRL command: ` $BLE `
 
 
 <br>
@@ -28,46 +28,46 @@ GBRL command: $BLE
 __________________________________________________________
 
 
-GBRL command: $BLE
+GBRL command: ` $BLE `
 
 <br>
 
 **Setup Network SSID**
 
-GBRL command: $BLE
+GBRL command: ` $BLE `
 
 <br>
 
 
 **View current WIFI Network**
 
-GBRL command: $BLE
+GBRL command: ` $BLE `
 
 <br>
 
 
 **Setup WIFI Password**
 
-GBRL command: $BLE
+GBRL command: ` $BLE `
 
 <br>
 
 **View WIFI Password**
 
-GBRL command: $BLE
+GBRL command: ` $BLE `
 
 <br>
 <br>
 
 **Synchronize Internet Time**
 
-GBRL command:
+GBRL command: ` $BLE `
 
 <br>
 
 **Upload measurements to a Data Repository**
 
-GBRL command:
+GBRL command: ` $BLE `
 
 <br>
 <br>
@@ -75,13 +75,13 @@ GBRL command:
 ### Concrete Specifications Configuration
 __________________________________________________________
 
-GBRL command:
+GBRL command: ` $BLE `
 
 <br>
 
 **Maturity Model Selection**
 
-GBRL command:
+GBRL command: ` $BLE `
 
 <br>
 <br>
@@ -90,31 +90,31 @@ GBRL command:
 __________________________________________________________
 
 
-GBRL command:
+GBRL command: ` $BLE `
 
 <br>
 
 **Motion Detection**
 
-GBRL command:
+GBRL command: ` $BLE `
 
 <br>
 
 **Onboard Temperature**
 
-GBRL command:
+GBRL command: ` $BLE `
 
 <br>
 
 **Onboard Humidity**
 
-GBRL command:
+GBRL command: ` $BLE `
 
 <br>
 
 **Battery Level**
 
-GBRL command:
+GBRL command: ` $BLE `
 
 <br>
 
