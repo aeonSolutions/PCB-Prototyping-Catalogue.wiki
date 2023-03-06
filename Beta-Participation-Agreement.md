@@ -66,21 +66,19 @@ the methods designated by AeonLabs and to promptly respond to any and all reason
 - If Participant is a company or other entity, Participant shall designate to AeonLabs, an employee or representative who will serve as the single point of contact and who will be responsible for maintaining communication with AeonLabs. In addition, the address, where Participant will test the
 Beta Test Material, will be provided to AeonLabs. If Participant changes either its contact person or address, it will promptly notify AeonLabs of such change.
 
-- Participants acknowledge that the Beta Test Materials may monitor and record persons in range, which may include persons of all ages. Participants are solely responsible for ensuring that they provide the appropriate notice to and obtain consent from, in accordance with applicable law, all
+- Participant acknowledge that the Beta Test Materials may monitor and record persons in range, which may include persons of all ages. Participants are solely responsible for ensuring that they provide the appropriate notice to and obtain consent from, in accordance with applicable law, all
 persons (or in the case of a person under the age of majority in the particular jurisdiction, appropriate parent or legal guardian) whose voice or image may be captured through the Beta Test Materials.
 
-- Participants agree, that as a condition of participation in the Beta Program, AeonLabs will have access to all video recorded by any AeonLabs device in the Beta Program for the purposes of research and refining our service.
+- Participant agree, that as a condition of participation in the Beta Program, AeonLabs will have access to all video recorded by any Participant device in the Beta Program for the purposes of research and refining AeonLabs's products and services.
 
 - Participant agrees to return the Beta Test Material in good condition (taking into account reasonable wear and tear) to AeonLabs within seven (7) days of Participant’s receipt of AeonLabs’s request to do so.
 
-- Any feedback, ideas, modifications, suggestions, improvements, and the like made by Participant with respect to the Beta Test Material (“Supportive Information”) will be the property of AeonLabs. Participant agrees to assign, and hereby assigns, all right, title, and interest worldwide in the Supportive Information and the related intellectual property rights to AeonLabs. AeonLabs may disclose or use Supportive Information for any purposes whatsoever without any obligation to Participant.
+- Any feedback, ideas, modifications, suggestions, improvements, and the like made by Participant with respect to the Beta Test Material (“Supportive Information”) will be facilitated online, in a public environment, for instance, on social media, where can benefit both the Participant and AeonLabs. Are provided "as is" and without any kind of intellectual property rights unless otherwise agreed to in writing by both parties. In that case, Participant agrees to assign, and hereby assigns, all right, title, and interest worldwide in the Supportive Information and the related intellectual property rights to AeonLabs. AeonLabs may disclose or use Supportive Information for any purposes whatsoever without any obligation to Participant.
 
 - Participant agrees to pay all incidental costs (such as costs for Internet and phone services, accessories, cabling, etc.) associated with the testing of the Beta Test Material and incurred during Participant’s possession of the Beta Test Material unless otherwise agreed to in writing by
 both parties.
 
-- You represent that neither you nor any household member is: a) a member of the press or any public newsgroup, or b) an employee or representative of any competitor of AeonLabs. “Competitor” means any person, firm, corporation, or other entity that provides products or services, or has any significant or material business, in either the home security or smart home industries.
-
-- Participant agrees to be bound by any additional terms and guidelines in AeonLabs’s Website Terms of Service (available at https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki), including any community guidelines and/or prohibited use, in connection with any user forums available or accessible during the Beta Program.
+- Participant agrees to be bound by any additional terms and guidelines in AeonLabs’s Website Terms of Service (available at https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki), including any community guidelines and/or specific types of open licensing, in connection with any user forums available or accessible during the Beta Program.
 
 <br>
 
