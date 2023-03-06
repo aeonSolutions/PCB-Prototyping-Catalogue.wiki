@@ -2,6 +2,10 @@
 
 <br>
 
+Communication with the smart device can be done using any open-source BLE terminal App. It utilizes Garble commands (GBRL) to do setup, configuration and data measurements visualization in a text format. 
+
+<br>
+
 ### BLE configuration
 __________________________________________________________
 
