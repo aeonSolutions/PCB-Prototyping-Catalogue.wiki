@@ -1,7 +1,6 @@
 ### About The Beta Participant Agreement
 
-Congratulations on being selected to participate in AeonLabs’s Beta Program! This Beta Participant Agreement is a legal document being executed between you and AeonLabs Connect Inc. (“AeonLabs”) that outlines your obligations by participating in the Beta Program. It is important for AeonLabs that you are
-comfortable with these terms. While it may not be exciting reading, you should read the entire agreement before you sign it. If you do not understand or agree to any part of the agreement, you should not sign this document and instead ask questions before completing it.
+Congratulations on being selected to participate in AeonLabs’s Beta Program! This Beta Participant Agreement is a legal document being executed between you and AeonLabs a personal brand of Miguel T. (“AeonLabs”) that outlines your obligations by participating in the Beta Program. It is important for AeonLabs that you are comfortable with these terms. While it may not be exciting reading, you should read the entire agreement before you sign it. If you do not understand or agree to any part of the agreement, you should not sign this document and instead ask questions before completing it.
 
 By signing this document, you are agreeing to all the provisions. Included in these terms is your agreement to:
 - Actively use and evaluate the product or service being tested;
