@@ -156,7 +156,16 @@ Participant shall not assign any rights or delegate any obligations under this A
 
  This Agreement represents the entire agreement between the parties regarding the subject matter hereof and supersedes any and all prior agreements between the parties, whether written or oral, regarding the subject matter hereof. This Agreement may not be modified or amended except by the written acceptance of both parties. IN WITNESS WHEREOF, the Participant agrees to the terms of this Agreement effective as of the date of this acceptance.
 
+<br>
+
 PARTICIPANT
+
 Signature   ____________________________________________________________________
+
 Participant Name (Print) _____________________________________________
+
 Date ___________________
+
+<br>
+<br>
+<br>
