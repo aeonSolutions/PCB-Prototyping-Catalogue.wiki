@@ -31,11 +31,15 @@ The proposed assembly solution utilizes a LiPo 2000mAh battery and is able to mo
   - [Hardware specifications](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Smart-Device-for-active-monitoring-Concrete---Hardware-specifications)
   - [Device Connectivity and Plugs](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Device-Connectivity-and-Plugs)
 
+<br>
+
 - Smart Device Assembly 
   - [Assembly Instructions](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Assembly-Instructions-of-the-Smart-Device-for-active-monitoring-Concrete) 
   - [Compatible LiPo Bateries](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Compatible-LiPo-Bateries-for-the-Smart-Device-for-active-monitoring-Concrete)
   - [Compatible Temperature Sensors](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Compatible-Temperature-Sensors--for-the-Smart-Device-for-active-monitoring-Concrete)
   - [Waterproof ABS Enclosure](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Waterproof-ABS-Enclosure-for-the-Smart-Device-for-active-monitoring-Concrete)
+
+<br>
 
 - Apps Compatible with this smart Device
   - [BLE Terminal Android App](https://play.google.com/store/apps/details?id=com.mightyit.gops.bleterminal&hl=en&gl=US&referrer=utm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_term%3Dble+terminal&pcampaignid=APPU_1_YoUDZLWFO8mG9u8P1YiVyAI)
