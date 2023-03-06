@@ -2,4 +2,6 @@
 
 <br>
 
-[JST PH2.0 2pin 3.7V 1000mAh 503450 Lithium Polymer LiPo Rechargeable Battery](https://s.click.aliexpress.com/e/_DCazQjb)
+[Waterproof Junction Box](https://s.click.aliexpress.com/e/_DCKIAm1)
+
+
