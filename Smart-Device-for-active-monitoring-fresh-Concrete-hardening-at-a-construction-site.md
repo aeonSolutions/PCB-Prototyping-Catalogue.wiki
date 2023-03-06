@@ -42,11 +42,11 @@ The proposed assembly solution utilizes a LiPo 2000mAh battery and is able to mo
 
 <br>
 
-**Communication with the smart device**
+**Communication with the Smart Device**
 
 - [Introduction]()
 - [GBRL style commands]()
-- [Upload measured data to a data repository]()
+- [Upload measured data to a Data Repository]()
 
 <br>
 
