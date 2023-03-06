@@ -5,6 +5,7 @@
 ### BLE configuration
 __________________________________________________________
 
+
 GBRL command: $BLE
 
 <br>
@@ -24,6 +25,8 @@ GBRL command: $BLE
 <br>
 
 ### WIFI configuration
+__________________________________________________________
+
 
 GBRL command: $BLE
 
@@ -67,12 +70,11 @@ GBRL command:
 
 GBRL command:
 
-__________________________________________________________
-
 <br>
 <br>
 
 ### Concrete Specifications Configuration
+__________________________________________________________
 
 GBRL command:
 
@@ -82,12 +84,12 @@ GBRL command:
 
 GBRL command:
 
-__________________________________________________________
-
 <br>
 <br>
 
 ### Onboard Sensors
+__________________________________________________________
+
 
 GBRL command:
 
