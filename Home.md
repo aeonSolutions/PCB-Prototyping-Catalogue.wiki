@@ -17,7 +17,7 @@ Welcome to AeonLabs's Conceptualization, Design & Prototyping Catalogue.
 
 <br>
 
-### home automation
+### Home Automation
 
 - [Wall mount Smart ON-OFF Switch](https://github.com/aeonSolutions/AeonLabs-Smart-Power-Switch-Outlet/blob/main/README.md) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Buy on Tindie Marketplace](https://www.tindie.com/products/aeonlabs/110-220v-smart-power-switch-for-indoor-lighting/)]
 - [Indoor Smart Plant Watering](https://github.com/aeonSolutions/AeonLabs-Indoor-Smart-Plant-Watering)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Buy on Tindie Marketplace](https://www.tindie.com/stores/aeonlabs/)]
