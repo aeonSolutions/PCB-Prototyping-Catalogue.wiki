@@ -4,7 +4,7 @@ Welcome to AeonLabs's Conceptualization, Design & Prototyping Catalogue.
 
 <br>
 
-## Available wiki by section
+## Smart Devices Fully Tested and Working
 
 ### Construction Industry/ Sector
 
