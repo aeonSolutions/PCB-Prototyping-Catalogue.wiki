@@ -1,13 +1,12 @@
-Welcome to AeonLabs's Conceptualization, Design & Prototyping Catalogue.
+<p align="center">
+   <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/home_automation.jpeg" height="300">
+</p>
+
+## Welcome to AeonLabs's Conceptualization, Design & Prototyping Catalogue.
 
 ░ ░[AeonLabs](https://www.linkedin.com/company/aeonlabs/), a personal brand of Miguel T., is about the conceptualization, design, and prototyping of open technology solutions for Enterprise businesses and Institutions. To know more about the author visit his [LinkedIn profile](https://www.linkedin.com/in/migueltomas/). 
 
 <br>
-<br>
-
-<p align="center">
-   <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/home_automation.jpeg" height="300">
-</p>
 
 ## Smart Devices Fully Tested and Working
 
