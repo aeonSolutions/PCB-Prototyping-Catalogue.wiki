@@ -33,6 +33,11 @@
  - [Smart Coffee Machine Add-on](https://github.com/aeonSolutions/AeonLabs-Home-Automation-Smart-Coffee-MAchine-Addon)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Buy on Tindie Marketplace](https://www.tindie.com/products/aeonlabs/home-automation-smart-coffee-machine-addon/)]
 
 <br>
+
+### Must Have
+- [Firmware Download / Burner](https://github.com/aeonSolutions/AeonLabs-MCU-Burner-USB-to-UART-TTL) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Buy on Tindie Marketplace](https://www.tindie.com/products/aeonlabs/mcu-firmware-burner-33v-50v-usb-to-uart-ttl/)]
+
+<br>
 <br>
 
 <p align="center">
