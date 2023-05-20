@@ -1,5 +1,3 @@
-## Below there's a list of available Kicad Projects with PCB designs and circuit schematics. Enjoy!
-
 <br />
 <br />
 
