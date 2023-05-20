@@ -21,6 +21,9 @@ Welcome to AeonLabs's Conceptualization, Design & Prototyping Catalogue.
 
 - [Smart 12-bit DAQ device with unique Data FingerPirnt ID](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)
 
+### Small Enterprises and Businesses
+ - [Smart Coffee Machine Add-on](https://github.com/aeonSolutions/AeonLabs-Home-Automation-Smart-Coffee-MAchine-Addon)
+
 <br>
 <br>
 
