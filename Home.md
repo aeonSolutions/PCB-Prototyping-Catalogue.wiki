@@ -30,7 +30,34 @@ Welcome to AeonLabs's Conceptualization, Design & Prototyping Catalogue.
 
 <br>
 
+## Get a free custom PCB for your DIY or Maker projects
+Get a Free PCB for yourself!
+Send me your device, hardware, or equipment and I will design a custom PCB for it. Free of charge. What i accept:
 
+- Home appliances
+- Office appliances
+- Industrial and commercial tools, equipment, machinery, and appliances.
+
+I will design your custom PCB for your DIY or Maker projects. Free of charge. Contact me on WhatsApp, Telegram, or WeChat to know how. Or email me at mtpsilva@gmail.com for more info.  Links above.
+
+<br />
+
+## Order a custom-made PCB delivered to your door
+Is possible to own or license any of the PCB designs publicly available here. Order custom-made, designed, and assembled PCBs according to the buyer's specifications.
+
+Buyer will get a more professional PCB without the usage of any fast deployment PCB modules available elsewhere on the internet, and instead, with all components built into the PCB.  
+
+Logos and markings are also delivered according to the buyer's specifications. All PCBs are CE-ready, meaning the buyer can certify the PCB and use the CE certification watermark on his products and services. 
+
+<p align="center">
+ 
+[<img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/certified%20logos.png" alt="" height="60">]()
+
+</p>
+
+Check this page to [learn](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/tree/main/custom_PCB) more and how to [order](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/tree/main/custom_PCB).
+
+<br>
 </br>
 
 ### Compatibility
