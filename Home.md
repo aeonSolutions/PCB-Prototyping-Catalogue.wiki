@@ -13,25 +13,25 @@ Welcome to AeonLabs's Conceptualization, Design & Prototyping Catalogue.
 
 ### Construction Industry/ Sector
 
-- [Smart Device for active monitoring fresh Concrete hardening at a construction site](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Smart-Device-for-active-monitoring-fresh-Concrete-hardening-at-a-construction-site) [[Buy on Tindie Marketplace](https://www.tindie.com/products/aeonlabs/smart-concrete-strength-monitor/)]
+- [Smart Device for active monitoring fresh Concrete hardening at a construction site](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Smart-Device-for-active-monitoring-fresh-Concrete-hardening-at-a-construction-site) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Buy on Tindie Marketplace](https://www.tindie.com/products/aeonlabs/smart-concrete-strength-monitor/)]
 
 <br>
 
 ### home automation
 
-- [Wall mount Smart ON-OFF Switch](https://github.com/aeonSolutions/AeonLabs-Smart-Power-Switch-Outlet/blob/main/README.md) [[Buy on Tindie Marketplace](https://www.tindie.com/products/aeonlabs/110-220v-smart-power-switch-for-indoor-lighting/)]
-- [Indoor Smart Plant Watering](https://github.com/aeonSolutions/AeonLabs-Indoor-Smart-Plant-Watering)  [[Buy on Tindie Marketplace](https://www.tindie.com/stores/aeonlabs/)]
+- [Wall mount Smart ON-OFF Switch](https://github.com/aeonSolutions/AeonLabs-Smart-Power-Switch-Outlet/blob/main/README.md) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Buy on Tindie Marketplace](https://www.tindie.com/products/aeonlabs/110-220v-smart-power-switch-for-indoor-lighting/)]
+- [Indoor Smart Plant Watering](https://github.com/aeonSolutions/AeonLabs-Indoor-Smart-Plant-Watering)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Buy on Tindie Marketplace](https://www.tindie.com/stores/aeonlabs/)]
 
 <br>
 
 ### Data Acquisition & Data Repositories
 
-- [Smart 12-bit DAQ device with unique Data FingerPirnt ID](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  [[Buy on Tindie Marketplace](https://www.tindie.com/stores/aeonlabs/)]
+- [Smart 12-bit DAQ device with unique Data FingerPirnt ID](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Buy on Tindie Marketplace](https://www.tindie.com/stores/aeonlabs/)]
 
 <br>
 
 ### Small Enterprises and Businesses
- - [Smart Coffee Machine Add-on](https://github.com/aeonSolutions/AeonLabs-Home-Automation-Smart-Coffee-MAchine-Addon)  [[Buy on Tindie Marketplace](https://www.tindie.com/products/aeonlabs/home-automation-smart-coffee-machine-addon/)]
+ - [Smart Coffee Machine Add-on](https://github.com/aeonSolutions/AeonLabs-Home-Automation-Smart-Coffee-MAchine-Addon)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Buy on Tindie Marketplace](https://www.tindie.com/products/aeonlabs/home-automation-smart-coffee-machine-addon/)]
 
 <br>
 <br>
