@@ -17,6 +17,13 @@ Welcome to AeonLabs's Conceptualization, Design & Prototyping Catalogue.
 
 <br>
 
+### home automation
+
+- [Wall mount Smart ON-OFF Switch](https://github.com/aeonSolutions/AeonLabs-Smart-Power-Switch-Outlet/blob/main/README.md)
+- [Indoor Smart Plant Watering](https://github.com/aeonSolutions/AeonLabs-Indoor-Smart-Plant-Watering)
+
+<br>
+
 ### Data Acquisition & Data Repositories
 
 - [Smart 12-bit DAQ device with unique Data FingerPirnt ID](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki)
