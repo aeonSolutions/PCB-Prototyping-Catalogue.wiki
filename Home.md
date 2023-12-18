@@ -4,7 +4,7 @@
 
 <p align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/PCB-Prototyping-Catalogue/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change Language</a> <br>
-Last update: 12-12-2023
+Last update: 18-12-2023
 </p>
 
 ## Welcome to AeonLabs's Conceptualization, Design & Prototyping Catalogue.
@@ -25,6 +25,7 @@ Last update: 12-12-2023
 
 - [Wall mount Smart ON-OFF Switch](https://github.com/aeonSolutions/AeonLabs-Smart-Power-Switch-Outlet/blob/main/README.md) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Buy on Tindie Marketplace](https://www.tindie.com/products/aeonlabs/110-220v-smart-power-switch-for-indoor-lighting/)]
 - [Indoor Smart Plant Watering](https://github.com/aeonSolutions/AeonLabs-Indoor-Smart-Plant-Watering)  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Buy on Tindie Marketplace](https://www.tindie.com/stores/aeonlabs/)]
+- [Smart EMF Shield Curtain for Windows and Balconies](https://github.com/aeonSolutions/Aeonlabs-Home-Automation-Smart-EMF-Shield-Curtain-for-Windows-and-Balconies)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Buy on Tindie Marketplace](https://www.tindie.com/stores/aeonlabs/)]
 
 <br>
 
