@@ -12,8 +12,17 @@ Last update: 22-12-2023
 ░ ░[AeonLabs](https://www.linkedin.com/company/aeonlabs/), a personal brand of Miguel T., is about the conceptualization, design, and prototyping of open technology solutions for Enterprise businesses and Institutions. To know more about the author visit his [LinkedIn profile](https://www.linkedin.com/in/migueltomas/). See [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/How-to-Hire-AeonLabs) how to hire AeonLabs.
 
 ### Where to Buy
- &nbsp; [buy on lectronz](https://lectronz.com/stores/aeonlabs)
 
+<p align="center">
+   <a href="https://lectronz.com/stores/aeonlabs">
+     <img height="50" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/lectronz.png">   
+   </a>
+   <a href="https://www.tindie.com/stores/aeonlabs/">
+     <img height="50" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/tindie_amazing_small.jpg">   
+   </a>
+</p>
+
+find the full list [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki#where-to-buy) of online stores where to buy AeonLabs hardware electronics.
 <br>
 
 ## Smart Devices Fully Tested and Working
