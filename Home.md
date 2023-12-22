@@ -22,7 +22,7 @@ Last update: 22-12-2023
    </a>
 </p>
 
-find the full list [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki#where-to-buy) of online stores where to buy AeonLabs hardware electronics.
+find the full list [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Where-to-Buy) of online stores where to buy AeonLabs hardware electronics.
 <br>
 
 ## Smart Devices Fully Tested and Working
