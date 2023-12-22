@@ -1,4 +1,7 @@
 <br>
+
+Anyone can buy any of Aeonlabs hardware electronics and smart devices on the stores listed below:
+
 <br>
 
 <p align="center">
