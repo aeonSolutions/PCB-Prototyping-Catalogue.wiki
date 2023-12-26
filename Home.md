@@ -29,7 +29,7 @@ find the full list [here](https://github.com/aeonSolutions/PCB-Prototyping-Catal
 
 ### Construction Industry/ Sector
 
-- [Smart Device for active monitoring fresh Concrete hardening at a construction site](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Smart-Device-for-active-monitoring-fresh-Concrete-hardening-at-a-construction-site) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Buy on Tindie Marketplace](https://www.tindie.com/products/aeonlabs/smart-concrete-strength-monitor/)] &nbsp; [buy on lectronz](https://lectronz.com/stores/aeonlabs)
+- [Smart Device for active monitoring fresh Concrete hardening at a construction site](https://aeonsolutions.github.io/products/concretematurity/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Buy on Tindie Marketplace](https://www.tindie.com/products/aeonlabs/smart-concrete-strength-monitor/)] &nbsp; [buy on lectronz](https://lectronz.com/stores/aeonlabs)
 
 <br>
 
