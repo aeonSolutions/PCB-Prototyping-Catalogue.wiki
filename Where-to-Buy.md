@@ -1,12 +1,12 @@
 <br>
 
-Anyone can buy any of Aeonlabs hardware electronics and smart devices on the stores listed below:
+Anyone can buy any of Aeonlabs hardware electronics and smart devices in the stores listed below:
 
 <br>
 
 <p align="center">
    <a href="https://www.elecrow.com">
-      <img height="100px" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/ELECROW_LOGO.png">
+      <img height="70px" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/ELECROW_LOGO.png">
    </a>
    <br>
     <sup> Faster Delivery Times</sup>
