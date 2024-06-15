@@ -14,7 +14,7 @@ AeonLabs Software and Hardware electronics solutions are available under both op
 When selecting an open-source/open-hardware license for your project, you contribute to free and open-source/hardware development by using any AeonLabs solutions under any of the following licenses: 
 - LGPL version 3
 - GPL version 2, and GPL version 3
-- Creative Commons share aLike non-commercial
+- [Creative Commons share aLike non-commercial](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en) - This is the default license unless stated otherwise in the readme.md file of a repository.
 
 <br>
 
@@ -23,6 +23,9 @@ When selecting an open-source/open-hardware license for your project, you contri
 GPL – All users have the right to obtain, modify and redistribute the full source code/hardware of your application. Your users are granted rights founded on[ the four freedoms of the GNU General Public License](https://www.gnu.org/licenses/quick-guide-gplv3.html).
 
 LGPL – Any modification to any AeonLabs Library or component covered by the [GNU Lesser General Public License](https://www.gnu.org/licenses/lgpl-3.0.en.html) must be contributed back to the community. This is the primary open-source/hardware AeonLabs license, which covers the majority of Aeonlabs libraries and applications.
+
+Creative Commons share aLike non-commercial -  This is the default license unless stated otherwise in the readme.md file of a repository. This license enables reusers to distribute, remix, adapt, and build upon the material in any medium or format for noncommercial purposes only, and only so long as attribution is given to the creator. CC BY-NC includes the following elements: BY: credit must be given to the creator.  You may not use the material for [commercial purposes ](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en#ref-commercial-purposes).
+ If you remix, transform, or build upon the material, you must distribute your contributions under the [same license ](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en#ref-same-license)as the original.
 
 Please note that there are parts of the code that are only provided under GPL for open-source/hardware users that will require you to license your application under a GPL-compatible license. AeonLabs solutions also ship with third-party open-source/hardware components that might require respective licensing compliance, if used. 
 
