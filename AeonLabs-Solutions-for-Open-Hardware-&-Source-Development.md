@@ -6,7 +6,7 @@ Before proceeding to download any of AeonLabs software solutions for open-source
 
 AeonLabs Software and Hardware electronics solutions are available under both open-source/open-hardware and commercial licenses. This dual-licensing model is based on the principle of **quid pro quo** – roughly meaning **“something for something.”**
 
-**Simply put, this is how it works:**  In return for the value you receive from using any Aeonlabs solutions to create your application (hardware/software), you are expected to give back by contributing to any of AeonLabs repositories, here on Github, or alternatively buying it (see Ecommerce platforms where AeonLabs sells).
+**Simply put, this is how it works:**  In return for the value you receive from using any Aeonlabs solutions to create your application (hardware/software), you are expected to give back by contributing to any of AeonLabs repositories, here on Github, or alternatively buying it (see [Ecommerce platforms](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Where-to-Buy) where AeonLabs sells).
 
 <br>
 
