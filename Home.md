@@ -108,7 +108,7 @@ Logos and markings are also delivered according to the buyer's specifications. A
 
 </p>
 
-Check this page to [learn](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/tree/main/custom_PCB) more and how to [order](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/tree/main/custom_PCB).
+Check this page to [learn](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Buy-Custom-Hardware-Electronics) more and how to [order](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Buy-Custom-Hardware-Electronics).
 
 <br>
 </br>
