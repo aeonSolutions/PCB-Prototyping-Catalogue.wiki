@@ -1,3 +1,9 @@
+<p align="center">
+   <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/raw/main/media/home_automation.jpg" height="300">
+</p>
+
+**Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >>  [Main Page - Open Hardware Electronics](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue)  >> [Open Hardware Electronics Wiki](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki)  >> Components i use on my PCB Designs
+
 ### In here one will find the following kind of components
 *CPUs*
 - Media Tek
