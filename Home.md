@@ -13,6 +13,10 @@ Last update: 15-08-2024
 
 ░ ░[AeonLabs](https://www.linkedin.com/company/aeonlabs/), a personal brand of Miguel T., is about the conceptualization, design, and prototyping of open technology solutions for Enterprise businesses and Institutions. To know more about the author visit his [LinkedIn profile](https://www.linkedin.com/in/migueltomas/). To learn more about AeonLabs [click here](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md).
 
+<div align="center">
+@@@@@@@@@
+</div> <br>
+
 ### Where to Buy
 
 <p align="center">
@@ -25,6 +29,7 @@ Last update: 15-08-2024
 </p>
 
 find the full list [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Where-to-Buy) of online stores where to buy AeonLabs hardware electronics.
+
 <br>
 
 ## Smart Devices Fully Tested and Working
