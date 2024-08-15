@@ -7,7 +7,7 @@
    <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/raw/main/media/home_automation.jpg" height="300">
 </p>
 
-**Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >>  [Main Page - Open Hardware Electronics](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue)  >> [Open Hardware Electronics Wiki](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki)  >> Components i use on my PCB Designs
+**Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >>  [Main Page - Open Hardware Electronics](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue)  >> [Open Hardware Electronics Wiki](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki)  >> Buy Custom Hardware Electronics
 
 ### Buy Custom Hardware Electronics
 Is possible to own or licence any of the PCB designs publicly available here. Order custom made, design and assembled PCBs according to the byer specifiations.
