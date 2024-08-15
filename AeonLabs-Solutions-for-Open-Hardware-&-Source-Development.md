@@ -1,4 +1,4 @@
-Before proceeding to download any of AeonLabs software solutions for open-source development and/or PCB hardware electronics development make sure you are choosing the right license for your project.
+Before proceeding to download any of AeonLab's open-source code software and/or open hardware electronics make sure you are choosing the right license for your project.
 
 <br>
 
