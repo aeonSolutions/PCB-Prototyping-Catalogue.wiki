@@ -33,6 +33,7 @@ find the full list [here](https://github.com/aeonSolutions/PCB-Prototyping-Catal
 <br>
 
 ## Smart Devices Fully Tested and Working
+To see a detailed page with all open hardware electronics fully tested & ready to buy online or order fabrication, [click here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Fully-tested-&-ready-to-use-PCB-designs)
 
 ### Construction Industry/ Sector
 
@@ -62,7 +63,9 @@ find the full list [here](https://github.com/aeonSolutions/PCB-Prototyping-Catal
 ### Must Have
 - [Firmware Download / Burner](https://github.com/aeonSolutions/AeonLabs-MCU-Burner-USB-to-UART-TTL) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Buy on Tindie Marketplace](https://www.tindie.com/products/aeonlabs/mcu-firmware-burner-33v-50v-usb-to-uart-ttl/)] &nbsp; [buy on lectronz](https://lectronz.com/stores/aeonlabs)
 
-To view a list with all open hardware electronics fully tested and working, [click here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Smart-Devices-Fully-Tested-and-Working).
+<br>
+
+To continue and view a full list with all open hardware electronics available and fully tested & working, [click here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Smart-Devices-Fully-Tested-and-Working).
 
 <br>
 <br>
@@ -74,9 +77,6 @@ To view a list with all open hardware electronics fully tested and working, [cli
 ## AeonLabs Open Hardware PCB Electronics
   - DIY versus PRO PCBs
     - [differences between the DIY and the PRO PCB versions](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/DIY-versus-PRO-smart-PCB-versions)
-
-  - Fully tested & ready to buy online or order fabrication
-    - [See the list here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Fully-tested-&-ready-to-use-PCB-designs)
 
   - PCB Components used
     - [List of components I use on my PCB designs](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Components-i-use-on-my-PCB-Designs)
