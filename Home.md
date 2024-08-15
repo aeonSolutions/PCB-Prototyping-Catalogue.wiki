@@ -28,7 +28,7 @@ Last update: 15-08-2024
    </a>
 </p>
 
-find the full list [here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Where-to-Buy) of online stores where to buy AeonLabs hardware electronics.
+find the full list [here](https://github.com/aeonSolutions/aeonSolutions/wiki/Where-to-Buy) of online stores where to buy AeonLabs hardware electronics.
 
 <br>
 
