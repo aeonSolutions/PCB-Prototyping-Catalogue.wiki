@@ -55,6 +55,8 @@ find the full list [here](https://github.com/aeonSolutions/PCB-Prototyping-Catal
 ### Must Have
 - [Firmware Download / Burner](https://github.com/aeonSolutions/AeonLabs-MCU-Burner-USB-to-UART-TTL) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[Buy on Tindie Marketplace](https://www.tindie.com/products/aeonlabs/mcu-firmware-burner-33v-50v-usb-to-uart-ttl/)] &nbsp; [buy on lectronz](https://lectronz.com/stores/aeonlabs)
 
+To view a list with all open hardware electronics fully tested and working, [click here](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Smart-Devices-Fully-Tested-and-Working).
+
 <br>
 <br>
 
