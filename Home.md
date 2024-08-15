@@ -74,7 +74,7 @@ To continue and view a full list with all open hardware electronics available an
    <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/Autonomous-car.jpg" height="300">
 </p>
 
-## AeonLabs Open Hardware PCB Electronics
+## AeonLabs Open Hardware Electronics
   - DIY versus PRO PCBs
     - [differences between the DIY and the PRO PCB versions](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/DIY-versus-PRO-smart-PCB-versions)
 
